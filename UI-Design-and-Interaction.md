@@ -1,5 +1,5 @@
 ## Early UI Concept Design:
-![DroneUI](https://i.imgur.com/1lF7R0p.png)
+![DroneUI](https://i.imgur.com/1lF7R0p.png)  
 Our drone program is currently only planned to use a single menu screen that relays all the information to the user, although we may implement extra screens as we move further into development. As you can see fro the concept above, the screen is split into three major parts; the cameras, the functions and the readouts.
 ### Cameras
 The cameras are essentially video feeds that are being directly received from the drone and displayed on screen. The drone we are using has both a back and front camera, so two camera sections are necessary in the UI. Our initial goal is to display the camera footage in the UI, if we are able to manage that we can then move attempt to optimise the output by doing things like decreasing the camera delay.
