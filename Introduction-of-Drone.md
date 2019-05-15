@@ -39,3 +39,5 @@ The AD.Drone 2.0 can be controlled from any client device supporting wifi. The p
 3. The client serve requests IP address from Drone DHCP server. 
 4. Drone DHCP server gives client device an IP address, this address is: The Drone own IP address +1(For drone 1.0); the drone own IP address + a number between 1 and 4 (for drone 2.0)
 5. Client device can start to send the request the drone IP address and its services ports.
+
+Reference: https://jpchanson.github.io/ARdrone/ParrotDevGuide.pdf
